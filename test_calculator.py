@@ -1,6 +1,5 @@
 import math
 
-import pytest
 
 from calculator import Calculator, exponentiate, logarithm, square_root
 
